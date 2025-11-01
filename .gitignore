@@ -1,0 +1,22 @@
+# Rust
+# Compiled files
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo lock file (pro binární aplikace obvykle commitujeme)
+# Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rust Analyzer
+rust-analyzer/

@@ -1,0 +1,13 @@
+[package]
+name = "what_number"
+version = "0.1.0"
+edition = "2021"
+authors = ["Vaše jméno <vas@email.com>"]
+description = "Jednoduchá konzolová hra na hádání čísel - můj první Rust projekt"
+license = "MIT"
+repository = "https://github.com/VASE_UZIVATELSKE_JMENO/what_number"
+keywords = ["game", "guessing", "learning", "beginner"]
+categories = ["games"]
+
+[dependencies]
+rand = "0.8.5"
